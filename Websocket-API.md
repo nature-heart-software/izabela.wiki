@@ -38,5 +38,5 @@ Here's a list of all the events you can send:
 
 # Demo
 
-Here's a [code sample](https://glitch.com/edit/#!/radical-witty-blanket?path=src%2Fapp.jsx%3A11%3A49) using the
+Here's a [code sample](https://glitch.com/~radical-witty-blanket) using the
 `message:start` event to trigger an action on the page. Send any message from Izabela and watch the character react!

@@ -1,5 +1,3 @@
-# How to use
-
 By default, press `Ctrl` + `Enter` to open Izabela.
 
 The text input will be focused allowing you to type your message and send it. The selected text-to-speech engine will

@@ -6,7 +6,7 @@ You only need 3 things to make this work:
 - The virtual audio cable configured as an audio output in Izabela
 - The virtual audio cable configured as an audio input in the targe application
 
-## Install a virtual audio cable from Izabela
+# Install a virtual audio cable from Izabela
 
 > You can skip this step if you already have a virtual audio cable installed.
 
@@ -27,7 +27,7 @@ You can install a virtual audio cable directly from Izabela in the settings.
 
 > **Note:** A restart is required after installing the virtual audio cable.
 
-## Or install a virtual audio cable manually
+# Or install a virtual audio cable manually
 
 > You can skip this step if you already have a virtual audio cable installed.
 
@@ -49,7 +49,7 @@ manually from the official [VB-Audio website](https://vb-audio.com/index.htm).
 
 > **Note:** A restart is required after installing the virtual audio cable.
 
-## Select the virtual audio cable
+# Select the virtual audio cable
 
 - Select the virtual audio cable as an audio output in Izabela
 

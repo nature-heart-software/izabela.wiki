@@ -1,0 +1,1 @@
+> This guides assumes you already created and imported Google Clout service account credentials. (Follow this guide)[https://github.com/nature-heart-software/izabela/wiki/How-to-get-Google-Cloud-service-account-credentials-for-STTTS-and-Translation] if that's not the case.

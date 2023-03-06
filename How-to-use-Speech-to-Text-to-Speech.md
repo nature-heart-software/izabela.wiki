@@ -23,6 +23,14 @@ There should be an icon in the top left corner of your screen indicating you tha
 
 ![image](https://user-images.githubusercontent.com/15323067/223219702-ad87da91-bc02-4820-b3fd-6a9814c01f4d.png)
 
-# How to use Automatice speech recognition
+# How to use Automatic speech recognition
+* Select the language you want your speech to be recognized in
+* Select the input device you want to use as "Recording device"
+* Select "Automatic" as "Speech recognition stragegy"
+* Set the amount of volume required in order to activate speech recording (in dB). **Make sure the volume of ambient sound around you is BELOW that value and the volume of your speech ABOVE it. Make sure the speech recognition indicator is NOT showing constantly in the top left corner of your screen.**
 
+![image](https://user-images.githubusercontent.com/15323067/223222232-489de31a-401b-479c-b5a1-cef76f242d11.png)
 
+You can now speak into the selected recording device to transcribe speech. There should be an icon in the top left corner of your screen indicating you that your speech is being recorded.
+
+![image](https://user-images.githubusercontent.com/15323067/223219702-ad87da91-bc02-4820-b3fd-6a9814c01f4d.png)

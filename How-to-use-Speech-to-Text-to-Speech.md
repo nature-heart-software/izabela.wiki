@@ -1,4 +1,4 @@
-> **IMPORTANT NOTE:** No matter which speech recognition strategy, **MAKE SURE THAT THE SPEECH RECOGNITION INDICATOR IN THE TOP LEFT CORNER OF YOUR SCREEN IS NOT SHOWING ALL THE TIME!!!** This means you have configured your setup incorrectly and can lead to high billing costs. I made sure this never happens with the default values but follow this guide **CAREFULLY** just in case.
+> **IMPORTANT NOTE:** No matter which speech recognition strategy you use: **MAKE SURE THAT THE SPEECH RECOGNITION INDICATOR IN THE TOP LEFT CORNER OF YOUR SCREEN IS NOT SHOWING ALL THE TIME!!!** This means you have configured your settings incorrectly and can lead to high billing costs. I made sure this never happens with the default values but follow this guide **CAREFULLY** just in case.
 
 > This guide assumes you already created and imported Google Cloud service account credentials. [Follow this guide](https://github.com/nature-heart-software/izabela/wiki/How-to-get-Google-Cloud-service-account-credentials-for-STTTS-and-Translation) if that's not the case.
 

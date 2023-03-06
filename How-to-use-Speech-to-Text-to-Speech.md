@@ -1,1 +1,26 @@
-> This guides assumes you already created and imported Google Clout service account credentials. [Follow this guide](https://github.com/nature-heart-software/izabela/wiki/How-to-get-Google-Cloud-service-account-credentials-for-STTTS-and-Translation) if that's not the case.
+> This guides assumes you already created and imported Google Cloud service account credentials. [Follow this guide](https://github.com/nature-heart-software/izabela/wiki/How-to-get-Google-Cloud-service-account-credentials-for-STTTS-and-Translation) if that's not the case.
+
+Once Google Cloud account credentials are imported, you can enable the feature in the settings under "Audio Input".
+
+![image](https://user-images.githubusercontent.com/15323067/223215626-e322accf-eb33-4648-b74a-f62eb6051d66.png)
+
+There are 2 speech recognition strategies to use Speech-to-Text-to-Speech (STTTS):
+* Push-to-record 
+* Automatic speech detection
+
+# How to use Push-to-record
+* Select the language you want your speech to be recognized in
+* Select the input device you want to use as "Recording device"
+* Select "Push-to-record" as "Speech recognition stragegy"
+* Set a key to press in order to record your speech
+
+![image](https://user-images.githubusercontent.com/15323067/223218604-7742651f-a40f-4da3-9dd1-97cb11fe1639.png)
+
+You can now press the registered key, speak into the selected recording device then release the registered key to transcribe speech. 
+There should be an icon in the top left corner of your screen indicating you that your speech is being recorded.
+
+![image](https://user-images.githubusercontent.com/15323067/223219702-ad87da91-bc02-4820-b3fd-6a9814c01f4d.png)
+
+# How to use Automatice speech recognition
+
+

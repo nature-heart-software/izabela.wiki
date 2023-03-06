@@ -6,7 +6,7 @@ Once Google Cloud account credentials are imported, you can enable the feature i
 
 ![image](https://user-images.githubusercontent.com/15323067/223215626-e322accf-eb33-4648-b74a-f62eb6051d66.png)
 
-There are 2 speech recognition strategies to use Speech-to-Text-to-Speech (STTTS):
+There are 2 speech recognition strategies you can use for Speech-to-Text-to-Speech:
 * Push-to-record 
 * Automatic speech detection
 

@@ -28,7 +28,6 @@ Enable Google Cloud Translation for the project if you want to use Translation.
 ![image](https://user-images.githubusercontent.com/15323067/223190880-c47948a3-e19b-45be-b07a-acb1a1df5898.png)
 
 # Create a Google Cloud service account credentials file
-Create a Google Cloud service account credentials file that you can import in Izabela.
 * Go to: https://console.cloud.google.com/apis/credentials?project=izabela-tts
 * Click on "Create Credentials" and then "Service account" and make sure "Izabela TTS" is selected at the top
 
@@ -43,11 +42,9 @@ Create a Google Cloud service account credentials file that you can import in Iz
 
 ![image](https://user-images.githubusercontent.com/15323067/223195034-a64fcdbf-40c4-4dc9-aca0-fd17727b9d3b.png)
 
-* Press "Done" to create the service account. You shoul be redirected to the credentials page
+* Press "Done" to create the service account
 
-![image](https://user-images.githubusercontent.com/15323067/223196037-a9468cb9-0cb1-42f4-be2f-9e002e95a486.png)
-
-* Click on the newly create service account
+* You should be redirected to the credentials page then click on the newly create service account
 
 ![image](https://user-images.githubusercontent.com/15323067/223196240-806a3890-5c05-4018-ad1b-f022c2a84338.png)
 
@@ -60,7 +57,7 @@ Create a Google Cloud service account credentials file that you can import in Iz
 
 ![image](https://user-images.githubusercontent.com/15323067/223197156-ef3f2643-d5b3-4333-bd3c-853ccfcf0b3c.png)
 
-You should be prompted to download the service account credentials.
+You should be prompted to download the service account credentials file.
 * Import the service account credentials file in Izabela
 
 ![image](https://user-images.githubusercontent.com/15323067/223198272-71d9b965-ba3f-47ad-aef8-16f92666f218.png)

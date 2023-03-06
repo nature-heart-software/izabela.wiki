@@ -33,7 +33,8 @@ Enable Google Cloud Translation for the project if you want to use Translation.
 
 ![image](https://user-images.githubusercontent.com/15323067/223192957-1ac0c0ee-4c7a-465b-a6ea-64589f3fb01a.png)
 
-* Enter a name for the service account 
+* Enter a name for the service account
+* Click "Create and continue"
 
 ![image](https://user-images.githubusercontent.com/15323067/223193809-b340411d-0397-4c21-832f-d1fd43d7f773.png)
 

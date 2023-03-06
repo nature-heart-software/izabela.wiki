@@ -44,7 +44,6 @@ Enable Google Cloud Translation for the project if you want to use Translation.
 ![image](https://user-images.githubusercontent.com/15323067/223195034-a64fcdbf-40c4-4dc9-aca0-fd17727b9d3b.png)
 
 * Press "Done" to create the service account
-
 * You should be redirected to the credentials page then click on the newly created service account
 
 ![image](https://user-images.githubusercontent.com/15323067/223196240-806a3890-5c05-4018-ad1b-f022c2a84338.png)

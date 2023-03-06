@@ -10,7 +10,7 @@ There are 2 speech recognition strategies to use Speech-to-Text-to-Speech (STTTS
 * Push-to-record 
 * Automatic speech detection
 
-# How to use Push-to-record
+# How to use Push-to-Record
 * Select the language you want your speech to be recognized in
 * Select the input device you want to use as "Recording device"
 * Select "Push-to-record" as "Speech recognition stragegy"
@@ -23,7 +23,7 @@ There should be an icon in the top left corner of your screen indicating you tha
 
 ![image](https://user-images.githubusercontent.com/15323067/223219702-ad87da91-bc02-4820-b3fd-6a9814c01f4d.png)
 
-# How to use Automatic speech recognition
+# How to use automatic speech recognition
 * Select the language you want your speech to be recognized in
 * Select the input device you want to use as "Recording device"
 * Select "Automatic" as "Speech recognition stragegy"

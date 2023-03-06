@@ -1,1 +1,1 @@
-test
+[How to use](https://github.com/nature-heart-software/izabela/wiki/How-to-use)

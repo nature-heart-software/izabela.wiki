@@ -2,18 +2,18 @@
 
 **IMPORTANT NOTE**: The credentials generated in this guide should be treated like passwords. **NEVER** share your credentials with anyone unless you know what you're doing. If you think your credentials are compromised, please return to the credentials page, generate new ones and delete the previous ones.
 
-## Table of content
+# Table of content
 * [Create an Amazon Web Services account](#create-an-amazon-web-services-account)
 * [Create a Cognito access](#create-a-cognito-access)
 * [Enable access to Amazon Polly](#enable-access-to-amazon-polly)
 
-## Create an Amazon Web Services account
+# Create an Amazon Web Services account
 * Go to: [https://aws.amazon.com](https://aws.amazon.com)
 * Create an AWS account
 
 ![image](https://user-images.githubusercontent.com/15323067/142482900-cce31fcd-8ccc-4545-96a2-293ff208d366.png)
 
-## Create a Cognito access
+# Create a Cognito access
 Once your account has been created, create a Cognito access to link to Izabela.
 * Go to: [https://console.aws.amazon.com/cognito/v2/home](https://console.aws.amazon.com/cognito/v2/home) 
 * Select the region closest to yours in the top right
@@ -43,7 +43,7 @@ You'll land on the detail page for the Identity Pool we just created. On that pa
 ![image](https://user-images.githubusercontent.com/15323067/142492229-a7cc1aef-ccf0-4237-80ad-5849fc6e4648.png)
 ![image](https://user-images.githubusercontent.com/15323067/223084803-ac27f5b4-cb69-49b0-8498-3948e6c5b5c8.png)
 
-## Enable access to Amazon Polly
+# Enable access to Amazon Polly
 Once your Cognito access has been created, enable access to Amazon Polly for your Identity Pool.
 * Go to: [https://console.aws.amazon.com/iamv2/home?#/roles](https://console.aws.amazon.com/iamv2/home?#/roles) and click on "Cognito_IzabelaTTSUnauth_Role"
 

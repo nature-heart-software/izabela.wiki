@@ -4,7 +4,7 @@ You only need 3 things to make this work:
 
 - A virtual audio cable installed
 - The virtual audio cable configured as an audio output in Izabela
-- The virtual audio cable configured as an audio input in the targe application
+- The virtual audio cable configured as an audio input in the target application
 
 # Install a virtual audio cable from Izabela
 

@@ -1,6 +1,6 @@
 If you want to support the project and don't want to go through the process of setting up your own credentials for each TTS engines, you can get Universal credentials by becoming a Supporter on Ko-fi!
 
-These credentials only have to be entered once and give access to most TTS engines (see the list of available engines here).
+These credentials only have to be entered once and give access to most TTS engines (see the [list of available engines here](https://github.com/nature-heart-software/izabela#available-engines)).
 
 You can join any subscription tier on my Ko-fi here:
 

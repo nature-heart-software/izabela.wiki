@@ -6,7 +6,7 @@
 
 # Credentials
 * [How to get Universal credentials](https://github.com/nature-heart-software/izabela/wiki/How-to-get-Universal-credentials)
-* [How to get Google Cloud service account credentials](https://github.com/nature-heart-software/izabela/wiki/How-to-get-Google-Cloud-service-account-credentials-for-STTTS-and-Translation)
+* [How to get Google Cloud service account credentials](https://github.com/nature-heart-software/izabela/wiki/How-to-get-Google-Cloud-service-account-credentials)
 * [How to get Google Cloud TTS credentials](https://github.com/nature-heart-software/izabela/wiki/How-to-get-Google-Cloud-TTS-credentials)
 * [How to get Amazon Polly credentials](https://github.com/nature-heart-software/izabela/wiki/How-to-get-Amazon-Polly-credentials)
 * [How to get Microsoft Azure TTS credentials](https://github.com/nature-heart-software/izabela/wiki/How-to-get-Microsoft-Azure-TTS-credentials)

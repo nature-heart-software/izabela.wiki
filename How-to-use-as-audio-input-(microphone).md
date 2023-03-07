@@ -1,4 +1,4 @@
-Izabela can be used as an audio input on any application that can receive audio inputs.
+Izabela can be used as an audio input in any application that can receive audio inputs.
 
 You only need 3 things to make this work:
 

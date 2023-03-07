@@ -1,5 +1,9 @@
 > **IMPORTANT NOTE**: The credentials generated in this guide should be treated like passwords. **NEVER** share your credentials with anyone unless you know what you're doing. If you think your credentials are compromised, please return to the credentials page, generate new ones and delete the previous ones.
 
+# Get Universal credentials instead
+If you don't want to setup these credentials yourself, I provide a service that allows you to get access to most TTS engines.
+[Learn more about it here.](https://github.com/nature-heart-software/izabela/wiki/How-to-get-Universal-credentials)
+
 # Create a Google Cloud Platform account
 * Go to: [https://cloud.google.com/gcp](https://cloud.google.com/gcp)
 * Create a Google Cloud Platform account

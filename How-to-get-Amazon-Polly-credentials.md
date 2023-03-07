@@ -2,8 +2,8 @@
 
 # Get Universal credentials instead
 If you don't want to setup these credentials yourself, I provide a service that allows you to get access to most TTS engines.
+[Learn more about it here](https://github.com/nature-heart-software/izabela/wiki/How-to-get-Universal-credentials).
 
-[Learn more about it on this page](https://github.com/nature-heart-software/izabela/wiki/How-to-get-Universal-credentials).
 # Table of content
 * [Create an Amazon Web Services account](#create-an-amazon-web-services-account)
 * [Create a Cognito access](#create-a-cognito-access)

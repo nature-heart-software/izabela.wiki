@@ -11,6 +11,7 @@
 * [How to get Amazon Polly credentials](https://github.com/nature-heart-software/izabela/wiki/How-to-get-Amazon-Polly-credentials)
 * [How to get Microsoft Azure TTS credentials](https://github.com/nature-heart-software/izabela/wiki/How-to-get-Microsoft-Azure-TTS-credentials)
 * [How to get IBM Watson credentials](https://github.com/nature-heart-software/izabela/wiki/How-to-get-IBM-Watson-credentials)
+* [How to get ElevenLabs credentials](https://github.com/nature-heart-software/izabela/wiki/How-to-get-ElevenLabs-credentials)
 
 # API 
 * [Websocket API](https://github.com/nature-heart-software/izabela/wiki/Websocket-API)

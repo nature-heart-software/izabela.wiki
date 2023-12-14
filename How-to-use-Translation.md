@@ -1,4 +1,4 @@
-> This guide assumes you already created and imported Google Cloud service account credentials. [Follow this guide](https://github.com/nature-heart-software/izabela/wiki/How-to-get-Google-Cloud-service-account-credentials-for-STTTS-and-Translation) if that's not the case.
+> This guide assumes you already created and imported Google Cloud service account credentials. [Follow this guide](https://github.com/nature-heart-software/izabela/wiki/How-to-get-Google-Cloud-service-account-credentials) if that's not the case.
 
 Once Google Cloud account credentials are imported, you can enable the feature in the settings under "Translation".
 

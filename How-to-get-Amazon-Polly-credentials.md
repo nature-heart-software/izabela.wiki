@@ -53,20 +53,20 @@ On that page you can copy the "Identity pool ID" for "izabela-tts".
 
 # Enable access to Amazon Polly
 Once your Cognito access has been created, enable access to Amazon Polly for your Identity Pool.
-* Go to: [https://console.aws.amazon.com/iamv2/home?#/roles](https://console.aws.amazon.com/iamv2/home?#/roles) and click on "Cognito_IzabelaTTSUnauth_Role"
+* Go to: [https://console.aws.amazon.com/iamv2/home?#/roles](https://console.aws.amazon.com/iamv2/home?#/roles) and click on "izabela-tts"
 
-![image](https://user-images.githubusercontent.com/15323067/142719893-94f24bce-f2b2-4032-b0f5-5e8f3c980d0a.png)
+![image](https://github.com/nature-heart-software/izabela/assets/15323067/067e16b9-1a90-4306-8d50-ac8520f615aa)
 
-You'll land on the detail page for the role "Cognito_IzabelaTTSUnauth_Role". On that page:
-* Click on "Attach policies"
+You'll land on the detail page for the role "izabela-tts". On that page:
+* Click on "Add permissions" then click on "Attach policies"
 
-![image](https://user-images.githubusercontent.com/15323067/142720004-dace8e66-5a73-4e40-9ef5-7ac7d082dcab.png)
+![image](https://github.com/nature-heart-software/izabela/assets/15323067/84b65b08-3a64-4153-85c8-734f02370da4)
 
-You'll land on the policy list page for the role "Cognito_IzabelaTTSUnauth_Role". On that page:
+You'll land on the policy list page for the role "izabela-tts". On that page:
 * Search "Polly" to filter the list
 * Check "AmazonPollyReadOnlyAccess"
-* Click on "Attach policy" to confirm
+* Click on "Attach permissions" to confirm
 
-![image](https://user-images.githubusercontent.com/15323067/142720035-6db46525-e828-470d-a9f5-3b31ae43afdf.png)
+![image](https://github.com/nature-heart-software/izabela/assets/15323067/3f775a43-e481-4d64-98cc-bbc25ac4e7df)
 
 After that you should be able to use Amazon Polly in Izabela.

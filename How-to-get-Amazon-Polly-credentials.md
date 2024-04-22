@@ -24,11 +24,25 @@ Once your account has been created, create a Cognito access to link to Izabela.
 ![image](https://user-images.githubusercontent.com/15323067/142485977-c2f87be6-9bd4-4332-93de-307b2e0fc1fa.png)
 
 You'll land on the Identity pool creation page. On that page:
-* Set Izabela TTS as  "Identity pool name"
-* Select "Enable access to unauthenticated identities"
-* Click "Create Pool" to confirm
+* Select "Guest Access"
+* Click "Next" to confirm
+* Select "Create a new IAM Role" (make sure you create a new one, you will run into issues if you select an existing one)
 
-![image](https://user-images.githubusercontent.com/15323067/142488871-5a0751a3-4ae0-4752-ae43-cd21971c42fc.png)
+![image](https://github.com/nature-heart-software/izabela/assets/15323067/89e6dbf5-9a78-4049-8fe5-aa6e3e436766)
+
+* Enter "izabela-tts" in "IAM role name"
+* Click "Next" to confirm
+
+![image](https://github.com/nature-heart-software/izabela/assets/15323067/d00806f8-b78b-486c-b8ed-4cb47c24dd4c)
+
+* Enter "izabela-tts" in "Name"
+* Click "Next" to confirm
+
+![image](https://github.com/nature-heart-software/izabela/assets/15323067/8f034bf9-969f-4bd5-9f4c-d55154fca6b5)
+
+* Click "Create identity pool"
+
+![image](https://github.com/nature-heart-software/izabela/assets/15323067/dfc761fe-90c8-48de-879a-d12fed4cd814)
 
 You'll land on the role creation page for the Identity Pool we just created. On that page:
 * Click on "Show details"

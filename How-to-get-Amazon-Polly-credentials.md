@@ -28,21 +28,21 @@ You'll land on the Identity pool creation page. On that page:
 * Click "Next" to confirm
 * Select "Create a new IAM Role" (make sure you create a new one, you will run into issues if you select an existing one)
 
-![image](https://github.com/nature-heart-software/izabela/assets/15323067/89e6dbf5-9a78-4049-8fe5-aa6e3e436766)
+![image](https://github.com/nature-heart-software/izabela/assets/15323067/061367f8-605b-4e1c-8a22-12ffdad22744)
 
 * Enter "izabela-tts" in "IAM role name"
 * Click "Next" to confirm
 
-![image](https://github.com/nature-heart-software/izabela/assets/15323067/d00806f8-b78b-486c-b8ed-4cb47c24dd4c)
+![image](https://github.com/nature-heart-software/izabela/assets/15323067/5776954b-c79a-4008-8522-7ea313df6cc2)
 
 * Enter "izabela-tts" in "Name"
 * Click "Next" to confirm
 
-![image](https://github.com/nature-heart-software/izabela/assets/15323067/8f034bf9-969f-4bd5-9f4c-d55154fca6b5)
+![image](https://github.com/nature-heart-software/izabela/assets/15323067/878f00a1-64d1-4c78-b4bc-998352a07054)
 
 * Click "Create identity pool"
 
-![image](https://github.com/nature-heart-software/izabela/assets/15323067/dfc761fe-90c8-48de-879a-d12fed4cd814)
+![image](https://github.com/nature-heart-software/izabela/assets/15323067/c5d2f538-534c-462a-b2c1-dfea5d9b57f7)
 
 You'll land on the role creation page for the Identity Pool we just created. On that page:
 * Click on "Show details"

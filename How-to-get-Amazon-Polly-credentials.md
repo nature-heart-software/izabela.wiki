@@ -60,7 +60,7 @@ Once your Cognito access has been created, enable access to Amazon Polly for you
 You'll land on the detail page for the role "izabela-tts". On that page:
 * Click on "Add permissions" then click on "Attach policies"
 
-![image](https://github.com/nature-heart-software/izabela/assets/15323067/84b65b08-3a64-4153-85c8-734f02370da4)
+![image](https://github.com/nature-heart-software/izabela/assets/15323067/f827b59c-a3de-4726-ae5c-ee5b8b00f9c8)
 
 You'll land on the policy list page for the role "izabela-tts". On that page:
 * Search "Polly" to filter the list

@@ -6,4 +6,34 @@ This guide will show how to run a simple Node.js server written in JavaScript wh
 
 ## Prerequisites
 * [Node.js](https://nodejs.org/en)
-* Text Editor
+* Text Editor (Notepad)
+* Command Line Interface (Terminal)
+
+## How to run the example sample
+First we'll run the example sample to make sure everything is installed correctly.
+
+After downloading Node.js your Terminal should have access to new commands including:
+* `node` in order to run JavaScript in a terminal
+* `npm` in order to install JavaScript dependencies
+
+For now, create a new folder containing the files `package.json` and `index.json` from the example sample found [here](https://github.com/nature-heart-software/izabela/tree/dev/examples/custom-engine-api).
+
+![image](https://github.com/user-attachments/assets/29cc65c9-f84a-486c-a7b2-b718ee9e1d23)
+
+Right click on the folder and click on "Open in Terminal".
+
+![image](https://github.com/user-attachments/assets/6860e928-a48e-4a4a-bb14-345e1ba42f79)
+
+This should open the default Windows Terminal in the current directory.
+
+![image](https://github.com/user-attachments/assets/f80d2635-f010-471d-b591-0d94bb0372f2)
+
+In this terminal you should be able to run these commands:
+* `npm install` in order to install the depencies from our package.json
+* `npm run start` in order to run the start script from out package.json
+
+![image](https://github.com/user-attachments/assets/37727a80-03a8-4e90-83fe-2dd87c88225c)
+
+You can check if the custom Speech Engine works by pasting the API Endpoint in Izabela:
+
+![image](https://github.com/user-attachments/assets/1b727b25-403b-4fb7-bdb0-3d16db221a87)

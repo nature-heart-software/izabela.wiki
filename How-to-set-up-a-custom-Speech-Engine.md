@@ -6,11 +6,10 @@ This guide will show how to run a simple Node.js server written in JavaScript wh
 
 ## Prerequisites
 * [Node.js](https://nodejs.org/en)
-* Text Editor (Notepad)
 * Command Line Interface (Terminal)
 
 ## How to run the example sample
-First we'll run the example sample to make sure everything is installed correctly.
+We'll run the example sample to make sure everything is installed correctly.
 
 After downloading Node.js your Terminal should have access to new commands including:
 * `node` in order to run JavaScript in a terminal

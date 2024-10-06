@@ -3,6 +3,7 @@
 * [How to use as audio input (microphone)](https://github.com/nature-heart-software/izabela/wiki/How-to-use-as-audio-input-(microphone))
 * [How to use Speech-to-Text-to-Speech](https://github.com/nature-heart-software/izabela/wiki/How-to-use-Speech-to-Text-to-Speech)
 * [How to use Translation](https://github.com/nature-heart-software/izabela/wiki/How-to-use-Translation)
+* [How to set up a custom Speech Engine](https://github.com/nature-heart-software/izabela/wiki/How-to-set-up-a-custom-Speech-Engine)
 
 # Credentials
 * [How to get Universal credentials](https://github.com/nature-heart-software/izabela/wiki/How-to-get-Universal-credentials)

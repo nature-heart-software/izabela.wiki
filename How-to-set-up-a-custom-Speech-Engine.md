@@ -39,3 +39,5 @@ You can check if the custom Speech Engine works by pasting the API Endpoint in I
 You can add any Text-to-Speech solution as long as your local server returns the correct data for Izabela. 
 
 You can find how requests and responses should look like on the [Custom Engine API example sample page](https://github.com/nature-heart-software/izabela/tree/dev/examples/custom-engine-api).
+
+You can use this custom ChatGPT prompt if you don't know where to start: https://chatgpt.com/share/67028671-67e4-800d-8a76-d365a62758ad

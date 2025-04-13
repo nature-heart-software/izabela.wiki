@@ -20,6 +20,7 @@ Here's a list of all the events you can intercept:
 | Event                    | Payload          | Description                                                                 |
 | ------------------------ | ---------------- | --------------------------------------------------------------------------- |
 | `message:load`           | `IzabelaMessage` | Triggered when a message started loading                                    |
+| `message:response:data`  | `ResponseData`   | Triggered when extra data for a message is available (e.g.: timestamps)     |
 | `message:start`          | `IzabelaMessage` | Triggered when the audio for a message started playing                      |
 | `message:end`            | `IzabelaMessage` | Triggered when the audio for a message stopped playing or an error occurred |
 | `message:error`          | `IzabelaMessage` | Triggered when an error occurred                                            |
